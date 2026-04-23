@@ -53,8 +53,8 @@ export default function App() {
       <ProjectSection />
 
       <footer className="py-8 text-center text-gray-400">
-        Made with ❤️ by <span className="text-cyan-400">Kartik Narwal</span>
-      </footer>
+  Crafted for <span className="text-cyan-400">Developers & Learners</span>
+</footer>
     </div>
   );
 }
